@@ -7,7 +7,7 @@ This algorithm creates random joint angles within specified tolerances, then sol
 Algorithm 2: Inverse Kinematic Geometric Solver. 
 This algorithm reads the Excel file created by the first algorithm, then solves it iteratively to find it's own Inverse Kinematics solutions for the joint angles corresponding to x,y,z position. It stores its solutions as a second sheet. 
 
-Algorithm 3: ANN Inverse Kinematic Solver. 
+Algorithm 3: ExtraTrees Regressor-based Inverse Kinematic Solver. 
 This algorithm trains a regressor to solve the Inverse Kinematics created by the generation algorithm. It trains off the same spreadsheet, then creates another sheet storing its solutions. 
 
 Algorithm 4: Plotting 
