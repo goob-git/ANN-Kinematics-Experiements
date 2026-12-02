@@ -1,4 +1,4 @@
-# Kinematics-Experiements
+# Kinematics-Experiments
 Below are documented the functions of each algorithm. 
 
 Algorithm 1: Forward Kinematics. 
