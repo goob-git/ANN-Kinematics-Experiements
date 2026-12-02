@@ -13,4 +13,4 @@ Algorithm 3: ANN Inverse Kinematic Solver.
 This algorithm trains a regressor to solve the Inverse Kinematics created by the generation algorithm. It trains off the same spreadsheet, then creates another sheet storing its solutions. 
 
 Algorithm 4: Plotting 
-This algorithm is semi-vibecoded currently. Please forgive me time was limited. It just takes the joint angles provided by the two solution algorithms and converts them into a 3-D plot of the robotic arm position. 
+It just takes the joint angles provided by the two solution algorithms and converts them into a 3-D plot of the robotic arm position, this was done as a failsafe if our physical robotic arm did not work (group research project). 
