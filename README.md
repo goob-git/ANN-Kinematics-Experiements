@@ -1,7 +1,10 @@
 # ANN-Kinematics-Experiements
 Constrasting the traditional Inverse Kinematics world, with ANN-based approaches. 
+The aim of this research study is to compare the efficiency, scalability and performance of geometric kinematic solving algorithms as opposed to deep learning, ANN driven approximation models for selected forward/inverse kinematics problems in a real-world environment.
+The algorithm’s efficiency will be measured and contrasted by analysing and comparing the hardware resources they utilise while performing their function. These hardware resources include metrics such at RAM utilization, CPU utilization and GPU compute used to perform calculations.
+Other performance factors such as how common kinematics issues are managed, execution latency and positional prediction accuracy will also be documented and compared where possible on a case-by-case basis. 
 
-This repository currently consists out of four algorithms that need to be used in a specific order for functionality to be achieved. 
+This study is conducted to broaden knowledge base to the currently fast-developing field of robotics and AI. The trade-off between traditional hard-coded solvers and novel O(1) neural algorithms is currently under-explored in this field. This study provides more insight into this topic. 
 
 Algorithm 1: Forward Kinematics. 
 This algorithm creates random joint angles within specified tolerances, then solves them to create a list of random x, y, z, pitch and joint angle combinations. This is then stored in an Excel file. 
