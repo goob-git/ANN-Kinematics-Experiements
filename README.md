@@ -14,3 +14,5 @@ This algorithm trains a regressor to solve the Inverse Kinematics created by the
 
 Algorithm 4: Plotting 
 It just takes the joint angles provided by the two solution algorithms and converts them into a 3-D plot of the robotic arm position, this was done as a failsafe if our physical robotic arm did not work (group research project). 
+
+You are welcome to read through the mini dissertation if you want experimental results and further insights into how the algorithms work :)
