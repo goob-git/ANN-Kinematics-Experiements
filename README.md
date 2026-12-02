@@ -1,4 +1,4 @@
-# ANN-Kinematics-Experiements
+# Kinematics-Experiements
 Below are documented the functions of each algorithm. 
 
 Algorithm 1: Forward Kinematics. 
